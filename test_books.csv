@@ -1,0 +1,4 @@
+title,author,isbn,year,genre,format,description,read_by,engagements,room,bookshelf_number,shelf_number,position
+The Great Gatsby,F. Scott Fitzgerald,9780743273565,1925,"Classics, Fiction",Physical,A classic novel about the American Dream.,Elizabeth,READ|Connor|5|A masterpiece!;READ|Elizabeth|4|Great prose,Living Room,1,2,5
+Project Hail Mary,Andy Weir,9780593135204,2021,Sci-Fi,Audiobook,A lone astronaut must save the earth.,Connor,"READ|Connor|4.5|A phenomenal listen, very well done.",Audible,,,
+1984,George Orwell,9780451524935,1949,Dystopian,E-Book,Big Brother is watching you.,,TO_READ|Elizabeth||Highly recommended,Kindle,,,
